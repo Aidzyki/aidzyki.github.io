@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1516683821,
+    "name": "serpantinum-screen-lyrics",
+    "description": "Click-through synced lyrics for Serpantinum. Nine screen positions, adjustable timing, font size and background opacity.",
+    "language": "QML",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1513878220,
+    "name": "desktop-lab",
+    "description": "Linux desktop and streaming tools for Hyprland, OBS, voice input and Android. Screenshots, demos and setup guides in Russian.",
+    "language": "Python",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1503392001,
+    "name": "clipper",
+    "description": null,
+    "language": "Rust",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1503326563,
+    "name": "nowplaying",
+    "description": null,
+    "language": "Rust",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1503243525,
+    "name": "am8-mixer",
+    "description": "Minimalist Rust (eframe/egui) audio mixer for Arch Linux & Hyprland using pactl",
+    "language": "Rust",
+    "fork": false,
+    "topics": [
+      "archlinux",
+      "audio-mixer",
+      "eframe",
+      "egui",
+      "hyprland",
+      "pipewire",
+      "rust"
+    ],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1484292549,
+    "name": "mc-setup.sh",
+    "description": null,
+    "language": "Shell",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1483742278,
+    "name": "eac-arch-linux",
+    "description": "Universal setup script for **Easy Anti-Cheat Linux v2** (Fortnite and other EAC Linux v2 titles) on **Arch Linux**",
+    "language": "Shell",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  },
+  {
+    "id": 1448383011,
+    "name": "rust_chrome",
+    "description": " Rust Chrome — Material You Edition",
+    "language": "Rust",
+    "fork": false,
+    "topics": [],
+    "private": false,
+    "visibility": "public",
+    "owner": {
+      "login": "Aidzyki"
+    }
+  }
+]
